@@ -1,0 +1,23 @@
+{
+  "name": "license-guard",
+  "version": "0.1.0",
+  "description": "MCP safety-gate server + CLI auditor for OSS license compatibility",
+  "type": "module",
+  "main": "src/mcp.js",
+  "bin": {
+    "license-guard": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/mcp.js",
+    "audit": "node src/cli.js audit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "license-checker-rseidelsohn": "^4.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "license", "spdx", "safety"],
+  "license": "MIT"
+}
